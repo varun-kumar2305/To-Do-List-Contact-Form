@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>To-Do List & Contact Form</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- To-Do List Section -->
+<div class="container todo-container">
+    <h2>📝 To-Do List</h2>
+    <div class="input-row">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button id="addTaskBtn">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+</div>
+
+<!-- Contact Form Section -->
+<div class="container">
+    <h2>📩 Contact Us</h2>
+    <div class="contact-container">
+        <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+            <div class="error" id="nameError"></div>
+        </div>
+        <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+            <div class="error" id="emailError"></div>
+        </div>
+        <div class="form-group full-width">
+            <label for="message">Message *</label>
+            <textarea id="message" placeholder="Write your message"></textarea>
+            <div class="error" id="messageError"></div>
+        </div>
+        <div class="form-group full-width">
+            <button id="submitBtn">Submit</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
